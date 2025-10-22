@@ -1,0 +1,268 @@
+/* General page styling */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f0f4f8);
+  margin: 0;
+  padding: 20px;
+}
+
+/* Start Screen */
+#start-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+}
+
+#start-screen h1 {
+  margin-bottom: 20px;
+  font-size: 3rem;
+  color: #1e3a8a;
+}
+
+#start-screen p {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+#start-screen button {
+  padding: 12px 30px;
+  margin: 8px;
+  font-size: 1.2rem;
+  border: 2px solid #1e3a8a;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: white;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+#start-screen button:hover {
+  background-color: #dbeafe;
+  transform: scale(1.05);
+}
+
+/* Game Screen */
+#game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Game board */
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(80px, 1fr));
+  grid-template-rows: repeat(3, minmax(80px, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 20px;
+}
+
+/* Cells */
+.cell {
+  background-color: white;
+  border: 3px solid #1e3a8a;
+  font-size: 3rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  transition: background-color 0.3s, transform 0.2s;
+  aspect-ratio: 1 / 1; /* keeps cells square */
+}
+
+.cell:hover {
+  background-color: #dbeafe;
+  transform: scale(1.05);
+}
+
+/* Status and Restart */
+#status {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+#restart-btn {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 2px solid #1e3a8a;
+  background-color: white;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+#restart-btn:hover {
+  background-color: #dbeafe;
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  #game-board {
+    gap: 8px;
+  }
+
+  .cell {
+    font-size: 2rem;
+  }
+
+  #start-screen h1 {
+    font-size: 2.2rem;
+  }
+
+  #start-screen p {
+    font-size: 1.2rem;
+  }
+
+  #start-screen button {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+
+  #status {
+    font-size: 1.2rem;
+  }
+
+  #restart-btn {
+    font-size: 1rem;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 350px) {
+  #game-board {
+    gap: 5px;
+  }
+
+  .cell {
+    font-size: 1.5rem;
+  }
+
+  #start-scree/* General page styling */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f0f4f8);
+  margin: 0;
+  padding: 20px;
+}
+
+/* Start Screen */
+#start-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#start-screen h1 {
+  margin-bottom: 20px;
+  font-size: 3rem;
+  color: #1e3a8a;
+}
+
+#start-screen p {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+#start-screen button {
+  padding: 10px 25px;
+  margin: 5px;
+  font-size: 1.2rem;
+  border: 2px solid #1e3a8a;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: white;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+#start-screen button:hover {
+  background-color: #dbeafe;
+  transform: scale(1.05);
+}
+
+/* Game board and cells (same as before) */
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  grid-template-rows: repeat(3, 150px);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.cell {
+  background-color: white;
+  border: 3px solid #1e3a8a;
+  font-size: 3rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.cell:hover {
+  background-color: #dbeafe;
+  transform: scale(1.1);
+}
+
+#status {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+#restart-btn {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 2px solid #1e3a8a;
+  background-color: white;
+}
+
+#restart-btn:hover {
+  background-color: #dbeafe;
+  transform: scale(1.05);
+}
+n h1 {
+    font-size: 1.5rem;
+  }
+
+  #start-screen p {
+    font-size: 1rem;
+  }
+
+  #start-screen button {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+
+  #status {
+    font-size: 1rem;
+  }
+
+  #restart-btn {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+}
